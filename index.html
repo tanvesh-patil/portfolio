@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tanvesh Patil — Automation Engineer & Photographer</title>
+  <meta name="description" content="Tanvesh Patil: Automation Engineer (AIOps, ITOM, intelligent automation) and photographer based in Mumbai.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500&family=JetBrains+Mono:wght@400;500&family=Caveat:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="top">
+    <a class="brand" href="#top">
+      <span class="brand-name">Tanvesh Patil</span>
+      <span class="brand-tag">Automation <span class="amp">&amp;</span> Photography</span>
+    </a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" class="nav">
+      <a href="#about">About</a>
+      <a href="#work">Photography</a>
+      <a href="#projects">Engineering</a>
+      <a href="#experience">Experience</a>
+      <a href="#social">Connect</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ============ SPLIT HERO: lens | code ============ -->
+    <section class="hero" aria-label="Introduction">
+      <a class="half half-photo" href="#work">
+        <img src="https://picsum.photos/seed/tp-hero/1400/1100" alt="Wide landscape at dusk with soft light over the hills">
+        <div class="half-text">
+          <p class="eyebrow">Behind the lens</p>
+          <h1>I make<br><em>photographs.</em></h1>
+          <span class="cta">View the gallery →</span>
+        </div>
+      </a>
+
+      <a class="half half-code" href="#projects">
+        <pre class="terminal" aria-hidden="true"><code id="typed"></code><span class="caret"></span></pre>
+        <div class="half-text">
+          <p class="eyebrow">At the keyboard</p>
+          <h1>I build<br><em>automation.</em></h1>
+          <span class="cta">See the projects →</span>
+        </div>
+      </a>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section about" id="about">
+      <img class="about-img" src="https://picsum.photos/seed/tp-portrait/800/1000?grayscale" alt="Black and white portrait of Tanvesh holding a camera">
+      <div class="about-text">
+        <p class="eyebrow">About</p>
+        <h2>Two crafts,<br><em>one eye for detail.</em></h2>
+        <blockquote>“Good code and a good photograph share the same rule: remove everything that doesn't need to be there.”</blockquote>
+        <p>I'm an Automation Engineer in Mumbai with 6+ years across AIOps, ServiceNow ITSM/ITOM and Digitate ignio — automating event-driven workflows, root-cause analysis and remediation with Python, Bash, PowerShell and Groovy. My work has delivered up to 32% automation and 20–25% less manual effort for enterprise clients. Before that I was a Java/Spring Boot product engineer, and today I'm exploring GenAI and agentic AI.</p>
+        <p>Away from the keyboard I'm behind a camera. Engineering taught me structure and patience; photography taught me to notice what others walk past.</p>
+        <div class="about-split">
+          <div><span class="mono">01 / code</span><p>AIOps, ITOM &amp; intelligent automation</p></div>
+          <div><span class="mono">02 / lens</span><p>Landscape, street &amp; portrait</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PHOTOGRAPHY ============ -->
+    <section class="section" id="work">
+      <div class="section-head split-head">
+        <div>
+          <p class="eyebrow">01 — Photography</p>
+          <h2>Selected works</h2>
+        </div>
+        <p class="lede">Places, people and the light in between.</p>
+      </div>
+
+      <div class="filters" role="tablist" aria-label="Filter photos">
+        <button class="active" data-filter="all">All</button>
+        <button data-filter="landscape">Landscape</button>
+        <button data-filter="street">Street</button>
+        <button data-filter="portrait">Portrait</button>
+        <button data-filter="architecture">Architecture</button>
+      </div>
+
+      <!-- Rendered from the PHOTOS list in script.js -->
+      <div class="gallery" id="gallery"></div>
+    </section>
+
+    <!-- ============ ENGINEERING ============ -->
+    <section class="band-dark">
+      <div class="section" id="projects">
+        <div class="section-head split-head">
+          <div>
+            <p class="eyebrow">02 — Engineering</p>
+            <h2>Selected projects</h2>
+          </div>
+          <p class="lede">Automation and platforms I've designed, built and shipped for enterprise clients.</p>
+        </div>
+        <!-- Rendered from the PROJECTS list in script.js -->
+        <div class="projects" id="projectList"></div>
+      </div>
+    </section>
+
+    <!-- ============ TOOLKIT ============ -->
+    <section class="section" id="toolkit">
+      <div class="section-head center">
+        <p class="eyebrow">Toolkit</p>
+        <h2>What I work with</h2>
+      </div>
+      <div class="toolkit">
+        <div class="kit">
+          <h3><span class="mono">&lt;/&gt;</span> At the keyboard</h3>
+          <div id="kitCode"></div>
+        </div>
+        <div class="kit">
+          <h3><span class="mono">◎</span> Behind the lens</h3>
+          <div id="kitLens"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section" id="experience">
+      <div class="section-head">
+        <p class="eyebrow">Career</p>
+        <h2>Work Experience</h2>
+      </div>
+      <!-- Rendered from the EXPERIENCE list in script.js -->
+      <ol class="timeline" id="timeline"></ol>
+
+      <div class="edu-grid">
+        <div>
+          <p class="eyebrow">Education</p>
+          <ul class="edu" id="eduList"></ul>
+        </div>
+        <div>
+          <p class="eyebrow">Certifications</p>
+          <ul class="edu" id="certList"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SOCIAL ============ -->
+    <section class="section social" id="social">
+      <div class="section-head center">
+        <p class="eyebrow">Say hello</p>
+        <h2>Find me online</h2>
+        <p class="lede">For engineering roles, photo commissions or just a chat.</p>
+      </div>
+      <!-- Rendered from the SOCIALS list in script.js -->
+      <ul class="social-grid" id="socials"></ul>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Tanvesh Patil · Automation &amp; Photography · Mumbai, India</p>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+
+  <!-- ============ STICKY NOTE ============ -->
+  <aside class="sticky-note" id="note" aria-label="Quote of the day">
+    <button class="note-toggle" id="noteToggle" aria-label="Minimise quote">–</button>
+    <p class="note-label">Quote of the day</p>
+    <p class="note-quote" id="noteQuote"></p>
+    <p class="note-author" id="noteAuthor"></p>
+  </aside>
+
+  <!-- ============ LIGHTBOX ============ -->
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lb-close" aria-label="Close">×</button>
+    <button class="lb-prev" aria-label="Previous">‹</button>
+    <figure>
+      <img id="lbImg" alt="">
+      <figcaption id="lbCap"></figcaption>
+    </figure>
+    <button class="lb-next" aria-label="Next">›</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
