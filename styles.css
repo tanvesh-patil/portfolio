@@ -224,7 +224,8 @@ em { font-style: italic; }
 .note-quote { margin: 0; font-family: var(--hand); font-size: 1.45rem; line-height: 1.15; }
 .note-author { margin: .6rem 0 0; font-size: .78rem; text-align: right; opacity: .8; }
 .note-toggle { position: absolute; top: 4px; right: 6px; background: none; border: 0; font-size: 1.1rem; color: inherit; cursor: pointer; opacity: .6; }
-.sticky-note.min { width: 130px; padding: 14px 16px 10px; cursor: pointer; }
+.sticky-note.min { width: auto; padding: 14px 34px 10px 16px; cursor: pointer; }
+.sticky-note.min .note-label { white-space: nowrap; }
 .sticky-note.min .note-quote, .sticky-note.min .note-author { display: none; }
 .sticky-note.min .note-label { margin: 0; }
 
